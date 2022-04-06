@@ -5,11 +5,17 @@
 #### Header
 
 Titel `mei:title`
-Signatur(en)
-Besitznachweis
-Physisches Objekt: technische Daten
-* Anzahl der Trägermaterialien
-* Trägertyp
+***
+
+Signatur(en) `identifier type="shelfmark"`
+***
+
+Besitznachweis `mei:physLoc`
+***
+
+Physisches Objekt (technische Daten): alles innerhalb der `mei:physDesc`
+* Anzahl der Trägermaterialien: über `mei:manifestation` (für jedes Material eine manifestation)
+* Trägertyp: `mei:carrierForm`
 * Produktionsstufe
 * Laufzeit Bild
 * Laufzeit Audio
