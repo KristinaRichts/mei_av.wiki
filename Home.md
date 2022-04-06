@@ -23,4 +23,26 @@ Physisches Objekt: technische Daten
 * Tonformat mono/stereo
 * Textvermerke auf dem Filmträger außerhalb des Scanbereichs (z.B. Filmmaterialchargennummer)
 * Materialfilm, bemalter Film, etc. - Informationen
-* 
+* Begleitdokumente
+* Bilddatei (Scannerausgabe, Dateiformat)
+* Tondatei (Scannerausgabe, Dateiformat)
+* Bild - Kodierungssoftware
+* Bild - Codec
+* Bild - Container
+* Ton - Kodierungssoftware
+* Ton - Codec
+* Ton - Container
+* Auflösung Breite in px
+* Auflösung Höhe in px
+* Farbtiefe in bit
+* Farbraum
+* Bittiefe Audio in bit
+* Samplingrate in kHz
+* Information zur Audiospurbelegung
+* TC Informationen
+* Kapitelmarken (STCs)
+* Bitrate Mbit/Sek
+* Besonderheiten Datei
+* Zeitstempel der Datei
+Digitalisierungsprozess
+* Materialreinigung
