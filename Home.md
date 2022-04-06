@@ -1,10 +1,10 @@
 ## MEI/AV Wiki
 
 ### Elements needed for the encoding of audiovisual material
-``
+
 #### Header
 
-Titel <mei:title>
+Titel <title>
 Signatur(en)
 Besitznachweis
 Physisches Objekt: technische Daten
