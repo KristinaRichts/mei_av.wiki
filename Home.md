@@ -16,12 +16,12 @@ Besitznachweis `mei:physLoc`
 Physisches Objekt (technische Daten): alles innerhalb der `mei:physDesc`
 * Anzahl der Trägermaterialien: über `mei:manifestation` (für jedes Material eine manifestation)
 * Trägertyp: `mei:carrierForm`
-* Produktionsstufe
-* Laufzeit Bild
-* Laufzeit Audio
-* Abspielgeschwindigkeit B/s
-* Abspielgeschwindigkeit cm/s
-* Abspielgeschwindigkeit U/min
+* Produktionsstufe: Wäre das für die Audio-Ebene relevant?  Gibt es für Audio auch ein entsprechendes Vokabular?
+* Laufzeit Bild: `mei:perfDuration type="video"`
+* Laufzeit Audio: `mei:perfDuration type="audio"`
+* Abspielgeschwindigkeit B/s: `mei:playingSpeed` (mit Hilfe eines @unit-Attributs spezifizieren?, bislang geht nur @type)
+* Abspielgeschwindigkeit cm/s: s.o.
+* Abspielgeschwindigkeit U/min: s.o.
 * Videostandardsystem
 * Bildseitenverhältnis (Original)
 * Schwarzweiss/Farbe
