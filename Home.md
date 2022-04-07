@@ -52,7 +52,7 @@ physical object (technical data): `mei:physDesc`
 * Timestamp of the file
 Digitization process:
 * Cleaning of material
-* Quantity of glued areas / Menge der Klebestellen -->
+* Quantity of glued areas / Menge der Klebestellen --> `mei:condition`?
 * +++ Location of the glued areas
 * Peculiarities of a single role compared to a group of roles --> items
 * Time of digitization (timestamp of the file)
