@@ -22,8 +22,8 @@ Physisches Objekt (technische Daten): alles innerhalb der `mei:physDesc`
 * Abspielgeschwindigkeit B/s: `mei:playingSpeed` (mit Hilfe eines @unit-Attributs spezifizieren?, bislang geht nur @type)
 * Abspielgeschwindigkeit cm/s: s.o.
 * Abspielgeschwindigkeit U/min: s.o.
-* Videostandardsystem
-* Bildseitenverhältnis (Original)
+* Videostandardsystem: signalFormat o.Ä. scheint es noch nicht zu geben
+* Bildseitenverhältnis (Original): frameType scheint es noch nicht zu geben
 * Schwarzweiss/Farbe
 * Ton/stumm
 * Tonformat mono/stereo
