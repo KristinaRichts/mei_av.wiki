@@ -55,3 +55,6 @@ Digitization process:
 * Quantity of glued areas / Menge der Klebestellen -->
 * +++ Location of the glued areas
 * Peculiarities of a single role compared to a group of roles --> items
+* Time of digitization (timestamp of the file)
+* Publisher of digitized object
+* ...
