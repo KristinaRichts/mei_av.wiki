@@ -19,17 +19,17 @@ physical object (technical data): `mei:physDesc`
 * Production level: Would that be relevant for the audio layer?  Is there also a corresponding vocabulary for audio?
 * Runtime image: `mei:perfDuration type="video"`
 * Runtime audio: `mei:perfDuration type="audio"`
-* Abspielgeschwindigkeit B/s: `mei:playingSpeed` (mit Hilfe eines @unit-Attributs spezifizieren?, bislang geht nur @type)
-* Abspielgeschwindigkeit cm/s: s.o.
-* Abspielgeschwindigkeit U/min: s.o.
-* Videostandardsystem: signalFormat o.Ä. scheint es noch nicht zu geben
-* Bildseitenverhältnis (Original): frameType scheint es noch nicht zu geben
-* Schwarzweiss/Farbe
-* Ton/stumm
-* Tonformat mono/stereo
-* Textvermerke auf dem Filmträger außerhalb des Scanbereichs (z.B. Filmmaterialchargennummer)
-* Materialfilm, bemalter Film, etc. - Informationen
-* Begleitdokumente
+* Playback speed B/s: `mei:playingSpeed` (mit Hilfe eines @unit-Attributs spezifizieren?, bislang geht nur @type)
+* Playback speed cm/s: s.o.
+* Playback speed U/min: s.o. --> adjust values?
+* Video standard system: there is no element like signalFormat or similar 
+* Screen aspect ratio (original)/Bildseitenverhältnis (Original): there is no element like frameType or similar
+* Black and white/color
+* Sound/mute
+* Sound/Audio format mono/stereo
+* Text annotations on the film carrier outside the scan area (e.g. film material batch number) / Textvermerke auf dem Filmträger außerhalb des Scanbereichs (z.B. Filmmaterialchargennummer)
+* Material film, painted film, etc.
+* Accompanying documents; `mei:accMat`
 * Bilddatei (Scannerausgabe, Dateiformat)
 * Tondatei (Scannerausgabe, Dateiformat)
 * Bild - Kodierungssoftware
