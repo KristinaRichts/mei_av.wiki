@@ -26,16 +26,16 @@ physical object (technical data): `mei:physDesc`
 * Screen aspect ratio (original)/Bildseitenverhältnis (Original): there is no element like frameType or similar
 * Black and white/color
 * Sound/mute
-* Sound/Audio format mono/stereo
+* Sound/Audio format mono/stereo: `mei:soundChan`
 * Text annotations on the film carrier outside the scan area (e.g. film material batch number) / Textvermerke auf dem Filmträger außerhalb des Scanbereichs (z.B. Filmmaterialchargennummer)
 * Material film, painted film, etc.
 * Accompanying documents: `mei:accMat`
 * Image file (Scanner output, file format)
-* Audio file (Scanner output, file format)
+* Audio file (Scanner output, file format): `mei:avFile` (with @mimetype attribute)
 * Image - Encoding Software
 * Image - Codec
 * Image - Container
-* Audio - Encoding Software
+* Audio - Encoding Software: `mei:specRepro`
 * Audio - Codec
 * Audio - Container
 * Resolution width in px
