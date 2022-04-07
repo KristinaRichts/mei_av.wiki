@@ -29,26 +29,26 @@ physical object (technical data): `mei:physDesc`
 * Sound/Audio format mono/stereo
 * Text annotations on the film carrier outside the scan area (e.g. film material batch number) / Textvermerke auf dem Filmträger außerhalb des Scanbereichs (z.B. Filmmaterialchargennummer)
 * Material film, painted film, etc.
-* Accompanying documents; `mei:accMat`
-* Bilddatei (Scannerausgabe, Dateiformat)
-* Tondatei (Scannerausgabe, Dateiformat)
-* Bild - Kodierungssoftware
-* Bild - Codec
-* Bild - Container
-* Ton - Kodierungssoftware
-* Ton - Codec
-* Ton - Container
-* Auflösung Breite in px
-* Auflösung Höhe in px
-* Farbtiefe in bit
-* Farbraum
-* Bittiefe Audio in bit
-* Samplingrate in kHz
-* Information zur Audiospurbelegung
-* TC Informationen
-* Kapitelmarken (STCs)
-* Bitrate Mbit/Sek
-* Besonderheiten Datei
-* Zeitstempel der Datei
-Digitalisierungsprozess
-* Materialreinigung
+* Accompanying documents: `mei:accMat`
+* Image file (Scanner output, file format)
+* Audio file (Scanner output, file format)
+* Image - Encoding Software
+* Image - Codec
+* Image - Container
+* Audio - Encoding Software
+* Audio - Codec
+* Audio - Container
+* Resolution width in px
+* Resolution height in px
+* Color depth in bit
+* Color space
+* Audio bit depth in bit
+* Sampling rate in kHz
+* Audio track assignment information
+* TC Information --> ?
+* Chapter marks (STCs)/ Structural marks
+* Bitrate Mbit/Sec
+* Special features of the file
+* Timestamp of the file
+Digitization process:
+* Cleaning of material
