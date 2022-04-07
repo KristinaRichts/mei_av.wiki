@@ -4,21 +4,21 @@
 
 #### Header
 
-Titel `mei:title`
+title: `mei:title`
 ***
 
-Signatur(en) `identifier type="shelfmark"`
+shelf mark(s): `identifier type="shelfmark"`
 ***
 
-Besitznachweis `mei:physLoc`
+ownership: `mei:physLoc`
 ***
 
-Physisches Objekt (technische Daten): alles innerhalb der `mei:physDesc`
-* Anzahl der Trägermaterialien: über `mei:manifestation` (für jedes Material eine manifestation)
-* Trägertyp: `mei:carrierForm`
-* Produktionsstufe: Wäre das für die Audio-Ebene relevant?  Gibt es für Audio auch ein entsprechendes Vokabular?
-* Laufzeit Bild: `mei:perfDuration type="video"`
-* Laufzeit Audio: `mei:perfDuration type="audio"`
+physical object (technical data): `mei:physDesc`
+* Number of carrier materials: `mei:manifestation` (for each material a manifestation)
+* Carrier type: `mei:carrierForm`
+* Production level: Would that be relevant for the audio layer?  Is there also a corresponding vocabulary for audio?
+* Runtime image: `mei:perfDuration type="video"`
+* Runtime audio: `mei:perfDuration type="audio"`
 * Abspielgeschwindigkeit B/s: `mei:playingSpeed` (mit Hilfe eines @unit-Attributs spezifizieren?, bislang geht nur @type)
 * Abspielgeschwindigkeit cm/s: s.o.
 * Abspielgeschwindigkeit U/min: s.o.
