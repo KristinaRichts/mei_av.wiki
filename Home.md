@@ -4,9 +4,9 @@
 
 #### Header
 
-| Content | MEI element |
-| --- | --- |
-| title | `mei:title` |
+| Content | MEI element | Remarks |
+| --- | --- | --- |
+| title | `mei:title` | |
 
 
 
