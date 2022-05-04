@@ -23,15 +23,15 @@ This table serves as a basis for the documentation on coding audiovisual materia
 | Runtime image | `mei:perfDuration type="video"` | | |
 | Runtime audio | `mei:perfDuration type="audio"` | | |
 | Playback speed B/s | `mei:playingSpeed` | | (mit Hilfe eines @unit-Attributs spezifizieren?, bislang geht nur @type) |
-| Playback speed cm/s | s. o. | | |
-| Playback speed U/min | s. o. | | adjust values? |
+| **Playback speed cm/s** | s. o. | | |
+| **Playback speed U/min** | s. o. | | adjust values? |
 | Video standard system | | | there is no element like signalFormat or similar |
 | Screen aspect ratio (original)/Bildseitenverhältnis (Original) | | | there is no element like frameType or similar |
-| Black and white/color | | | |
-| Sound/mute | | | |
+| **Black and white/color** | | | |
+| **Sound/mute** | | | |
 | Sound/Audio format mono/stereo | `mei:soundChan` | | |
 | Text annotations on the film carrier outside the scan area (e.g. film material batch number) / Textvermerke auf dem Filmträger außerhalb des Scanbereichs (z.B. Filmmaterialchargennummer) | | |
-| Material film, painted film, etc. | | | 
+| **Material film, painted film, etc.** | | | 
 | Accompanying documents | `mei:accMat` | | |
 
 #### Digitized object
