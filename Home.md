@@ -13,7 +13,7 @@ shelf mark(s): `identifier type="shelfmark"`
 ownership: `mei:physLoc`
 ***
 
-physical object (technical data/description): `mei:physDesc`
+##### physical object (technical data/description): `mei:physDesc`
 * Number of carrier materials: `mei:manifestation` (for each material a manifestation)
 * Carrier type: `mei:carrierForm`
 * Production level: Would that be relevant for the audio layer?  Is there also a corresponding vocabulary for audio?
@@ -30,6 +30,8 @@ physical object (technical data/description): `mei:physDesc`
 * Text annotations on the film carrier outside the scan area (e.g. film material batch number) / Textvermerke auf dem Filmträger außerhalb des Scanbereichs (z.B. Filmmaterialchargennummer)
 * Material film, painted film, etc.
 * Accompanying documents: `mei:accMat`
+
+##### Digitized object
 * Image file (Scanner output, file format)
 * Audio file (Scanner output, file format): `mei:avFile` (with @mimetype attribute)
 * Image - Encoding Software
