@@ -29,8 +29,8 @@
 | Sound/mute | | | |
 | Sound/Audio format mono/stereo | `mei:soundChan` | | |
 | Text annotations on the film carrier outside the scan area (e.g. film material batch number) / Textvermerke auf dem Filmträger außerhalb des Scanbereichs (z.B. Filmmaterialchargennummer) | | |
-* Material film, painted film, etc.
-* Accompanying documents: `mei:accMat`
+| Material film, painted film, etc. | | | 
+| Accompanying documents | `mei:accMat` | | |
 
 ##### Digitized object
 * Image file (Scanner output, file format)
