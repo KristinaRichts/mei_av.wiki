@@ -1,5 +1,7 @@
 ## MEI/AV Wiki
 
+This table serves as a basis for the documentation on coding audiovisual materials in MEI on GitHub.
+
 ### Elements needed for the encoding of audiovisual material
 
 #### Titel, Signaturen, Besitz
