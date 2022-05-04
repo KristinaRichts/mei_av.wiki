@@ -20,8 +20,8 @@ physical object (technical data): `mei:physDesc`
 * Runtime image: `mei:perfDuration type="video"`
 * Runtime audio: `mei:perfDuration type="audio"`
 * Playback speed B/s: `mei:playingSpeed` (mit Hilfe eines @unit-Attributs spezifizieren?, bislang geht nur @type)
-* Playback speed cm/s: s.o.
-* Playback speed U/min: s.o. --> adjust values?
+* Playback speed cm/s: s. o.
+* Playback speed U/min: s. o. --> adjust values?
 * Video standard system: there is no element like signalFormat or similar 
 * Screen aspect ratio (original)/Bildseitenverhältnis (Original): there is no element like frameType or similar
 * Black and white/color
