@@ -12,7 +12,12 @@
 
 
 ##### physical object (technical data/description): `mei:physDesc`
-* Number of carrier materials: `mei:manifestation` (for each material a manifestation)
+
+| Content | MEI element | Suggested element | Remarks |
+| --- | --- | --- | --- |
+| Number of carrier materials | `mei:manifestation` | |(for each material a manifestation) |
+
+ 
 * Carrier type: `mei:carrierForm`
 * Production level: Would that be relevant for the audio layer?  Is there also a corresponding vocabulary for audio?
 * Runtime image: `mei:perfDuration type="video"`
