@@ -52,7 +52,8 @@ ownership: `mei:physLoc`
 * Bitrate Mbit/Sec
 * Special features of the file
 * Timestamp of the file
-Digitization process:
+
+##### Digitization process:
 * Cleaning of material
 * Quantity of glued areas / Menge der Klebestellen --> `mei:condition`?
 * +++ Location of the glued areas
