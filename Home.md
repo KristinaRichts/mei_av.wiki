@@ -53,7 +53,7 @@ This table serves as a basis for the documentation on coding audiovisual materia
 | Audio bit depth in bit | | |
 | Sampling rate in kHz | | |
 | Audio track assignment information | | |
-| TC Information | | --> ? |
+| TC Information | | | --> ? |
 | Chapter marks (STCs)/ Structural marks | | |
 | Bitrate Mbit/Sec | | |
 | Special features of the file | | |
