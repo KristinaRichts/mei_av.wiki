@@ -7,11 +7,8 @@
 | Content | MEI element | Remarks |
 | --- | --- | --- |
 | title | `mei:title` | |
+| shelf mark(s) | `identifier type="shelfmark"` | |
 
-
-
-shelf mark(s): `identifier type="shelfmark"`
-***
 
 ownership: `mei:physLoc`
 ***
