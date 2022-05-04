@@ -2,7 +2,7 @@
 
 ### Elements needed for the encoding of audiovisual material
 
-#### Header
+#### Titel, Signaturen, Besitz
 
 | Content | MEI element | Suggested element | Remarks |
 | --- | --- | --- | --- |
@@ -16,10 +16,9 @@
 | Content | MEI element | Suggested element | Remarks |
 | --- | --- | --- | --- |
 | Number of carrier materials | `mei:manifestation` | |(for each material a manifestation) |
+| Carrier type | `mei:carrierForm` | | |
+| Production level | | | Would that be relevant for the audio layer?  Is there also a corresponding vocabulary for audio? |
 
- 
-* Carrier type: `mei:carrierForm`
-* Production level: Would that be relevant for the audio layer?  Is there also a corresponding vocabulary for audio?
 * Runtime image: `mei:perfDuration type="video"`
 * Runtime audio: `mei:perfDuration type="audio"`
 * Playback speed B/s: `mei:playingSpeed` (mit Hilfe eines @unit-Attributs spezifizieren?, bislang geht nur @type)
