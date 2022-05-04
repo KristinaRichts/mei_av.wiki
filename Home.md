@@ -33,7 +33,10 @@
 | Accompanying documents | `mei:accMat` | | |
 
 #### Digitized object
-* Image file (Scanner output, file format)
+
+| Content | MEI element | Suggested element | Remarks |
+| --- | --- | --- | --- |
+| Image file (Scanner output, file format) | | |
 * Audio file (Scanner output, file format): `mei:avFile` (with @mimetype attribute)
 * Image - Encoding Software
 * Image - Codec
@@ -54,7 +57,7 @@
 * Special features of the file
 * Timestamp of the file
 
-#### Digitization process:
+#### Digitization process
 * Cleaning of material
 * Quantity of glued areas / Menge der Klebestellen --> `mei:condition`?
 * +++ Location of the glued areas
