@@ -62,3 +62,5 @@
 * Time of digitization (timestamp of the file)
 * Publisher of digitized object
 * ...
+
+<style>H1{color:Blue;}</style>
