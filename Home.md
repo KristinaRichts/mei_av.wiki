@@ -39,25 +39,25 @@ This table serves as a basis for the documentation on coding audiovisual materia
 | Content | MEI element | Suggested element | Remarks |
 | --- | --- | --- | --- |
 | Image file (Scanner output, file format) | | |
-* Audio file (Scanner output, file format): `mei:avFile` (with @mimetype attribute)
-* Image - Encoding Software
-* Image - Codec
-* Image - Container
-* Audio - Encoding Software: `mei:specRepro`
-* Audio - Codec
-* Audio - Container
-* Resolution width in px
-* Resolution height in px
-* Color depth in bit
-* Color space
-* Audio bit depth in bit
-* Sampling rate in kHz
-* Audio track assignment information
-* TC Information --> ?
-* Chapter marks (STCs)/ Structural marks
-* Bitrate Mbit/Sec
-* Special features of the file
-* Timestamp of the file
+| Audio file (Scanner output, file format) | `mei:avFile` (with @mimetype attribute) | |
+| Image - Encoding Software | | |
+| Image - Codec | | |
+| Image - Container | | |
+| Audio - Encoding Software | `mei:specRepro` | |
+| Audio - Codec | | |
+| Audio - Container | | |
+| Resolution width in px | | |
+| Resolution height in px | | |
+| Color depth in bit | | |
+| Color space | | |
+| Audio bit depth in bit | | |
+| Sampling rate in kHz | | |
+| Audio track assignment information | | |
+| TC Information | | --> ? |
+| Chapter marks (STCs)/ Structural marks | | |
+| Bitrate Mbit/Sec | | |
+| Special features of the file | | |
+| Timestamp of the file | | |
 
 #### Digitization process
 * Cleaning of material
