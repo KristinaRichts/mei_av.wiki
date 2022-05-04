@@ -5,8 +5,9 @@
 #### Header
 
 | Content | MEI element |
-| title | `mei:title` |
 | --- | --- |
+| title | `mei:title` |
+
 
 
 shelf mark(s): `identifier type="shelfmark"`
