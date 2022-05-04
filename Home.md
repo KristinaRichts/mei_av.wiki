@@ -4,14 +4,12 @@
 
 #### Header
 
-| Content | MEI element | Remarks |
-| --- | --- | --- |
-| title | `mei:title` | |
-| shelf mark(s) | `identifier type="shelfmark"` | |
+| Content | MEI element | Suggested element | Remarks |
+| --- | --- | --- | --- |
+| title | `mei:title` | | |
+| shelf mark(s) | `identifier type="shelfmark"` | | |
+| ownership | `mei:physLoc` | | |
 
-
-ownership: `mei:physLoc`
-***
 
 ##### physical object (technical data/description): `mei:physDesc`
 * Number of carrier materials: `mei:manifestation` (for each material a manifestation)
