@@ -63,4 +63,3 @@
 * Publisher of digitized object
 * ...
 
-<style>H1{color:Blue;}</style>
