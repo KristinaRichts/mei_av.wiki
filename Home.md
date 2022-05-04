@@ -11,7 +11,7 @@
 | ownership | `mei:physLoc` | | |
 
 
-##### physical object (technical data/description): `mei:physDesc`
+#### Physical object (technical data/description): `mei:physDesc`
 
 | Content | MEI element | Suggested element | Remarks |
 | --- | --- | --- | --- |
@@ -32,7 +32,7 @@
 | Material film, painted film, etc. | | | 
 | Accompanying documents | `mei:accMat` | | |
 
-##### Digitized object
+#### Digitized object
 * Image file (Scanner output, file format)
 * Audio file (Scanner output, file format): `mei:avFile` (with @mimetype attribute)
 * Image - Encoding Software
@@ -54,7 +54,7 @@
 * Special features of the file
 * Timestamp of the file
 
-##### Digitization process:
+#### Digitization process:
 * Cleaning of material
 * Quantity of glued areas / Menge der Klebestellen --> `mei:condition`?
 * +++ Location of the glued areas
