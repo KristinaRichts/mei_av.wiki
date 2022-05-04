@@ -4,7 +4,7 @@ This table serves as a basis for the documentation on coding audiovisual materia
 
 ### Elements needed for the encoding of audiovisual material
 
-#### Titel, Signaturen, Besitz
+#### Titles, Shelfmarks, Ownership
 
 | Content | MEI element | Suggested element | Remarks |
 | --- | --- | --- | --- |
