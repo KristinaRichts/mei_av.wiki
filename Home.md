@@ -65,10 +65,10 @@ This table serves as a basis for the documentation on coding audiovisual materia
 | --- | --- | --- | --- |
 | Cleaning of material | `mei:treatHist`/`mei:treatSched`? | | |
 | Quantity of glued areas / Menge der Klebestellen | `mei:condition`? | | |
-| + Location of the glued areas | | | requires possibility of exact addressing | 
+| **+ Location of the glued areas** | | | requires possibility of exact addressing | 
 | Peculiarities of a single role compared to a group of roles | | | should be sufficiently describable using multiple `mei:item`s |
-| Time of digitization (timestamp of the file) | | | |
-| Publisher of digitized object | | | |
+| **Time of digitization (timestamp of the file)** | | | |
+| **Publisher of digitized object** | | | |
 | ... | | | |
 
 To be expanded ... 
